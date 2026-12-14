@@ -1,0 +1,7 @@
+PASS: 98 unikke kommuner pr. panel
+PASS: 44 komplette SIU-udgiftsrækker
+PASS: Art 4.0 ejerforhold 4 summerer til 4.131.797.000 kr.
+PASS: Dagtilbudsposter summerer til 2.527.317.000 kr.
+PASS: Dragør HAND05 bevares som manglende
+PASS: Normaliserede kildedata og Python-syntaks
+API: Ikke testet live, DNS-opslag fejler i kørselsmiljøet.

@@ -1,0 +1,6 @@
+﻿source,municipalities,years,municipal_cells,missing_cells,zero_cells,negative_cells,excluded_aggregate_cells,missing_municipalities
+HAND05,97,"2018,2019,2020,2021,2022,2023,2024,2025",776,4,1,0,0,Dragør
+PBOERN2,98,"2021,2022,2023,2024,2025",1470,0,130,0,90,
+SIU002,98,2025,1764,450,216,2,18,
+REGK100_botilbud,98,2025,7350,0,5812,46,75,
+REGK100_dagtilbud,98,2025,1470,0,1162,1,15,

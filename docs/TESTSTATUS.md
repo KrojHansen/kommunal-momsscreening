@@ -1,0 +1,14 @@
+# Kontrol af den samlede projektpakke
+
+- Scripts 02, 03 og 05–10 er kørt fra en separat kopi af den samlede projektmappe. Alle afsluttede uden fejl. De tre CSV-filer fra prioriteringstrinnet blev sammenlignet med de arkiverede resultater (samme rækker, kolonner og værdier inden for 0,01 kr. absolut og 1e-8 relativ tolerance for numeriske værdier).
+- 98 kommuner, 196 kommune-områdeanalyser, 27 unikke kontrolkandidater. Prioritet A/B/C: 6/7/14. Betingede scenarier tilgængelige for 17; tilbageholdt for 10. Feltet for faktisk manglende momsrefusion er tomt i alle kandidatrækker.
+- Alle 27 PDF-rapporter er genereret med den senest reviderede rapportgenerator. Hver fil har to sider. Den selvstændige HTML-visning er genereret igen med de samme data; alle 27 indlejrede PDF'er har korrekt kommunenavn, indledning og scenariestatus. De to område-ZIP-filer indeholder henholdsvis 20 og 7 rapporter.
+- Samtlige Python-filer er syntakskontrolleret. Brugerfladens HTML og downloadfunktioner blev testet i browser ved den foregående v2-revision; frontenden og app.py er uændrede i denne samlede pakke.
+- Streamlit er ikke installeret i dette testmiljø, og Windows-startfilen er ikke afviklet på Windows her. Den konkrete lokale Streamlit-kørsel og eventuel ny pakkeinstallation skal derfor verificeres på brugerens computer. Den selvstændige HTML-visning er med som alternativ.
+- API-kørsler 01 og 04 er ikke gentaget her. De tidligere lokale kørsler lykkedes ifølge brugerens terminaloutput. Historiske rå API-svar og API-metadata er ikke med i arkivet; de kan hentes igen via scripts 01 og 04, hvis kilderne stadig tillader det. De faktiske historiske paneler, audit-filer, pilotrådata og analyser er inkluderet.
+
+Kontrol af kode og reproduktion er ikke dokumentation for faktiske momsfejl.
+
+Navneopdatering: Kommunal momsscreening. Alle 27 rapporter er regenereret og kontrolleret for nyt navn, to sider og kommunenavn i den indlejrede version. Alle CSV-resultater er byte-identiske med den tidligere pakke. Browserkontrol af den selvstændige HTML-visning er gennemført med det nye navn. Den lokale Streamlit-server er fortsat ikke testet her.
+
+Sproglig revision: Forsiden har én kort projektintroduktion i første person og et kort samlet metodeafsnit. Alle 27 rapporter har separate afsnit om formål/resultat og metode/udvælgelse, dansk navn og ingen pluralis i afsenderstemmen. Alle CSV-filer er byte-identiske med den forrige pakke. Alle PDF'er og indlejrede versioner er kontrolleret for to sider, nyt navn og metodeafsnit. Repræsentative PDF-downloads fra begge områder, detaljevisning, metodesiden og mobilbredde er testet i Chromium. En gentaget test af samtlige downloadknapper blev afbrudt af testmiljøet. Begge indlejrede ZIP-arkiver er kontrolleret. Streamlit og Windows-startfilen er fortsat ikke afviklet her.

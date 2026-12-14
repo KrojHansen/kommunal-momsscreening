@@ -1,0 +1,11 @@
+﻿area,scenario,selected,municipalities
+botilbud,reference,11,Aalborg; Bornholm; Favrskov; Furesø; Gladsaxe; Hedensted; Hillerød; Hjørring; København; Morsø; Odense
+botilbud,wider_band,14,Aalborg; Bornholm; Esbjerg; Favrskov; Fredericia; Furesø; Gladsaxe; Hedensted; Herning; Hillerød; Hjørring; København; Morsø; Odense
+botilbud,higher_minimum,11,Aalborg; Bornholm; Favrskov; Furesø; Gladsaxe; Hedensted; Hillerød; Hjørring; København; Morsø; Odense
+botilbud,lower_maximum,8,Bornholm; Favrskov; Furesø; Gladsaxe; Hedensted; Hillerød; Hjørring; København
+botilbud,all_four_years,9,Aalborg; Bornholm; Favrskov; Gladsaxe; Hillerød; Hjørring; København; Morsø; Odense
+dagtilbud,reference,2,Faxe; Lyngby-Taarbæk
+dagtilbud,tight_fit,2,Faxe; Lyngby-Taarbæk
+dagtilbud,wide_fit,2,Faxe; Lyngby-Taarbæk
+dagtilbud,net_margin_5pct,2,Faxe; Lyngby-Taarbæk
+dagtilbud,net_margin_10pct,1,Lyngby-Taarbæk

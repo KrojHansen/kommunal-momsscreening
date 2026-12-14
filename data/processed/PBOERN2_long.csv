@@ -1,0 +1,1471 @@
+﻿age,municipality,year,raw_value,value
+I alt,København,2021,1619,1619
+I alt,København,2022,1742,1742
+I alt,København,2023,1822,1822
+I alt,København,2024,1934,1934
+I alt,København,2025,2002,2002
+I alt,Frederiksberg,2021,387,387
+I alt,Frederiksberg,2022,357,357
+I alt,Frederiksberg,2023,355,355
+I alt,Frederiksberg,2024,311,311
+I alt,Frederiksberg,2025,191,191
+I alt,Dragør,2021,200,200
+I alt,Dragør,2022,199,199
+I alt,Dragør,2023,208,208
+I alt,Dragør,2024,202,202
+I alt,Dragør,2025,173,173
+I alt,Tårnby,2021,54,54
+I alt,Tårnby,2022,55,55
+I alt,Tårnby,2023,51,51
+I alt,Tårnby,2024,0,0
+I alt,Tårnby,2025,0,0
+I alt,Albertslund,2021,15,15
+I alt,Albertslund,2022,15,15
+I alt,Albertslund,2023,17,17
+I alt,Albertslund,2024,19,19
+I alt,Albertslund,2025,20,20
+I alt,Ballerup,2021,77,77
+I alt,Ballerup,2022,78,78
+I alt,Ballerup,2023,85,85
+I alt,Ballerup,2024,94,94
+I alt,Ballerup,2025,94,94
+I alt,Brøndby,2021,27,27
+I alt,Brøndby,2022,24,24
+I alt,Brøndby,2023,26,26
+I alt,Brøndby,2024,28,28
+I alt,Brøndby,2025,27,27
+I alt,Gentofte,2021,110,110
+I alt,Gentofte,2022,122,122
+I alt,Gentofte,2023,127,127
+I alt,Gentofte,2024,143,143
+I alt,Gentofte,2025,141,141
+I alt,Gladsaxe,2021,10,10
+I alt,Gladsaxe,2022,8,8
+I alt,Gladsaxe,2023,55,55
+I alt,Gladsaxe,2024,55,55
+I alt,Gladsaxe,2025,53,53
+I alt,Glostrup,2021,94,94
+I alt,Glostrup,2022,100,100
+I alt,Glostrup,2023,103,103
+I alt,Glostrup,2024,106,106
+I alt,Glostrup,2025,104,104
+I alt,Herlev,2021,0,0
+I alt,Herlev,2022,0,0
+I alt,Herlev,2023,0,0
+I alt,Herlev,2024,0,0
+I alt,Herlev,2025,0,0
+I alt,Hvidovre,2021,30,30
+I alt,Hvidovre,2022,28,28
+I alt,Hvidovre,2023,25,25
+I alt,Hvidovre,2024,20,20
+I alt,Hvidovre,2025,23,23
+I alt,Høje-Taastrup,2021,58,58
+I alt,Høje-Taastrup,2022,62,62
+I alt,Høje-Taastrup,2023,71,71
+I alt,Høje-Taastrup,2024,73,73
+I alt,Høje-Taastrup,2025,80,80
+I alt,Ishøj,2021,0,0
+I alt,Ishøj,2022,0,0
+I alt,Ishøj,2023,0,0
+I alt,Ishøj,2024,0,0
+I alt,Ishøj,2025,0,0
+I alt,Lyngby-Taarbæk,2021,178,178
+I alt,Lyngby-Taarbæk,2022,108,108
+I alt,Lyngby-Taarbæk,2023,110,110
+I alt,Lyngby-Taarbæk,2024,150,150
+I alt,Lyngby-Taarbæk,2025,177,177
+I alt,Rødovre,2021,44,44
+I alt,Rødovre,2022,46,46
+I alt,Rødovre,2023,47,47
+I alt,Rødovre,2024,43,43
+I alt,Rødovre,2025,43,43
+I alt,Vallensbæk,2021,0,0
+I alt,Vallensbæk,2022,0,0
+I alt,Vallensbæk,2023,0,0
+I alt,Vallensbæk,2024,0,0
+I alt,Vallensbæk,2025,0,0
+I alt,Allerød,2021,76,76
+I alt,Allerød,2022,78,78
+I alt,Allerød,2023,77,77
+I alt,Allerød,2024,75,75
+I alt,Allerød,2025,76,76
+I alt,Egedal,2021,122,122
+I alt,Egedal,2022,118,118
+I alt,Egedal,2023,119,119
+I alt,Egedal,2024,117,117
+I alt,Egedal,2025,115,115
+I alt,Fredensborg,2021,180,180
+I alt,Fredensborg,2022,225,225
+I alt,Fredensborg,2023,222,222
+I alt,Fredensborg,2024,211,211
+I alt,Fredensborg,2025,211,211
+I alt,Frederikssund,2021,132,132
+I alt,Frederikssund,2022,115,115
+I alt,Frederikssund,2023,113,113
+I alt,Frederikssund,2024,111,111
+I alt,Frederikssund,2025,111,111
+I alt,Furesø,2021,56,56
+I alt,Furesø,2022,39,39
+I alt,Furesø,2023,29,29
+I alt,Furesø,2024,31,31
+I alt,Furesø,2025,26,26
+I alt,Gribskov,2021,329,329
+I alt,Gribskov,2022,326,326
+I alt,Gribskov,2023,365,365
+I alt,Gribskov,2024,390,390
+I alt,Gribskov,2025,388,388
+I alt,Halsnæs,2021,76,76
+I alt,Halsnæs,2022,78,78
+I alt,Halsnæs,2023,78,78
+I alt,Halsnæs,2024,84,84
+I alt,Halsnæs,2025,86,86
+I alt,Helsingør,2021,403,403
+I alt,Helsingør,2022,409,409
+I alt,Helsingør,2023,431,431
+I alt,Helsingør,2024,409,409
+I alt,Helsingør,2025,387,387
+I alt,Hillerød,2021,127,127
+I alt,Hillerød,2022,125,125
+I alt,Hillerød,2023,130,130
+I alt,Hillerød,2024,127,127
+I alt,Hillerød,2025,128,128
+I alt,Hørsholm,2021,297,297
+I alt,Hørsholm,2022,313,313
+I alt,Hørsholm,2023,141,141
+I alt,Hørsholm,2024,196,196
+I alt,Hørsholm,2025,266,266
+I alt,Rudersdal,2021,112,112
+I alt,Rudersdal,2022,124,124
+I alt,Rudersdal,2023,142,142
+I alt,Rudersdal,2024,141,141
+I alt,Rudersdal,2025,156,156
+I alt,Bornholm,2021,404,404
+I alt,Bornholm,2022,413,413
+I alt,Bornholm,2023,433,433
+I alt,Bornholm,2024,434,434
+I alt,Bornholm,2025,436,436
+I alt,Greve,2021,165,165
+I alt,Greve,2022,167,167
+I alt,Greve,2023,173,173
+I alt,Greve,2024,256,256
+I alt,Greve,2025,281,281
+I alt,Køge,2021,242,242
+I alt,Køge,2022,252,252
+I alt,Køge,2023,128,128
+I alt,Køge,2024,0,0
+I alt,Køge,2025,0,0
+I alt,Lejre,2021,245,245
+I alt,Lejre,2022,247,247
+I alt,Lejre,2023,209,209
+I alt,Lejre,2024,214,214
+I alt,Lejre,2025,212,212
+I alt,Roskilde,2021,373,373
+I alt,Roskilde,2022,450,450
+I alt,Roskilde,2023,476,476
+I alt,Roskilde,2024,474,474
+I alt,Roskilde,2025,479,479
+I alt,Solrød,2021,62,62
+I alt,Solrød,2022,60,60
+I alt,Solrød,2023,57,57
+I alt,Solrød,2024,60,60
+I alt,Solrød,2025,61,61
+I alt,Faxe,2021,133,133
+I alt,Faxe,2022,130,130
+I alt,Faxe,2023,129,129
+I alt,Faxe,2024,142,142
+I alt,Faxe,2025,151,151
+I alt,Guldborgsund,2021,325,325
+I alt,Guldborgsund,2022,305,305
+I alt,Guldborgsund,2023,311,311
+I alt,Guldborgsund,2024,300,300
+I alt,Guldborgsund,2025,300,300
+I alt,Holbæk,2021,696,696
+I alt,Holbæk,2022,664,664
+I alt,Holbæk,2023,684,684
+I alt,Holbæk,2024,690,690
+I alt,Holbæk,2025,674,674
+I alt,Kalundborg,2021,182,182
+I alt,Kalundborg,2022,176,176
+I alt,Kalundborg,2023,179,179
+I alt,Kalundborg,2024,186,186
+I alt,Kalundborg,2025,192,192
+I alt,Lolland,2021,180,180
+I alt,Lolland,2022,187,187
+I alt,Lolland,2023,184,184
+I alt,Lolland,2024,186,186
+I alt,Lolland,2025,180,180
+I alt,Næstved,2021,241,241
+I alt,Næstved,2022,243,243
+I alt,Næstved,2023,214,214
+I alt,Næstved,2024,219,219
+I alt,Næstved,2025,217,217
+I alt,Odsherred,2021,159,159
+I alt,Odsherred,2022,186,186
+I alt,Odsherred,2023,187,187
+I alt,Odsherred,2024,195,195
+I alt,Odsherred,2025,191,191
+I alt,Ringsted,2021,107,107
+I alt,Ringsted,2022,82,82
+I alt,Ringsted,2023,85,85
+I alt,Ringsted,2024,90,90
+I alt,Ringsted,2025,94,94
+I alt,Slagelse,2021,276,276
+I alt,Slagelse,2022,292,292
+I alt,Slagelse,2023,272,272
+I alt,Slagelse,2024,295,295
+I alt,Slagelse,2025,259,259
+I alt,Sorø,2021,162,162
+I alt,Sorø,2022,171,171
+I alt,Sorø,2023,116,116
+I alt,Sorø,2024,116,116
+I alt,Sorø,2025,120,120
+I alt,Stevns,2021,132,132
+I alt,Stevns,2022,126,126
+I alt,Stevns,2023,131,131
+I alt,Stevns,2024,133,133
+I alt,Stevns,2025,138,138
+I alt,Vordingborg,2021,232,232
+I alt,Vordingborg,2022,221,221
+I alt,Vordingborg,2023,167,167
+I alt,Vordingborg,2024,173,173
+I alt,Vordingborg,2025,172,172
+I alt,Assens,2021,525,525
+I alt,Assens,2022,518,518
+I alt,Assens,2023,520,520
+I alt,Assens,2024,513,513
+I alt,Assens,2025,504,504
+I alt,Faaborg-Midtfyn,2021,532,532
+I alt,Faaborg-Midtfyn,2022,555,555
+I alt,Faaborg-Midtfyn,2023,552,552
+I alt,Faaborg-Midtfyn,2024,535,535
+I alt,Faaborg-Midtfyn,2025,551,551
+I alt,Kerteminde,2021,121,121
+I alt,Kerteminde,2022,120,120
+I alt,Kerteminde,2023,108,108
+I alt,Kerteminde,2024,111,111
+I alt,Kerteminde,2025,110,110
+I alt,Langeland,2021,61,61
+I alt,Langeland,2022,69,69
+I alt,Langeland,2023,58,58
+I alt,Langeland,2024,62,62
+I alt,Langeland,2025,64,64
+I alt,Middelfart,2021,239,239
+I alt,Middelfart,2022,241,241
+I alt,Middelfart,2023,240,240
+I alt,Middelfart,2024,244,244
+I alt,Middelfart,2025,255,255
+I alt,Nordfyns,2021,122,122
+I alt,Nordfyns,2022,126,126
+I alt,Nordfyns,2023,120,120
+I alt,Nordfyns,2024,116,116
+I alt,Nordfyns,2025,120,120
+I alt,Nyborg,2021,168,168
+I alt,Nyborg,2022,159,159
+I alt,Nyborg,2023,151,151
+I alt,Nyborg,2024,136,136
+I alt,Nyborg,2025,137,137
+I alt,Odense,2021,1012,1012
+I alt,Odense,2022,1067,1067
+I alt,Odense,2023,1183,1183
+I alt,Odense,2024,1229,1229
+I alt,Odense,2025,1301,1301
+I alt,Svendborg,2021,380,380
+I alt,Svendborg,2022,379,379
+I alt,Svendborg,2023,383,383
+I alt,Svendborg,2024,376,376
+I alt,Svendborg,2025,372,372
+I alt,Ærø,2021,32,32
+I alt,Ærø,2022,27,27
+I alt,Ærø,2023,22,22
+I alt,Ærø,2024,16,16
+I alt,Ærø,2025,21,21
+I alt,Billund,2021,171,171
+I alt,Billund,2022,177,177
+I alt,Billund,2023,177,177
+I alt,Billund,2024,186,186
+I alt,Billund,2025,172,172
+I alt,Esbjerg,2021,451,451
+I alt,Esbjerg,2022,453,453
+I alt,Esbjerg,2023,450,450
+I alt,Esbjerg,2024,423,423
+I alt,Esbjerg,2025,410,410
+I alt,Fanø,2021,0,0
+I alt,Fanø,2022,0,0
+I alt,Fanø,2023,0,0
+I alt,Fanø,2024,0,0
+I alt,Fanø,2025,0,0
+I alt,Fredericia,2021,453,453
+I alt,Fredericia,2022,456,456
+I alt,Fredericia,2023,476,476
+I alt,Fredericia,2024,481,481
+I alt,Fredericia,2025,494,494
+I alt,Haderslev,2021,207,207
+I alt,Haderslev,2022,213,213
+I alt,Haderslev,2023,99,99
+I alt,Haderslev,2024,92,92
+I alt,Haderslev,2025,88,88
+I alt,Kolding,2021,355,355
+I alt,Kolding,2022,371,371
+I alt,Kolding,2023,382,382
+I alt,Kolding,2024,390,390
+I alt,Kolding,2025,407,407
+I alt,Sønderborg,2021,171,171
+I alt,Sønderborg,2022,175,175
+I alt,Sønderborg,2023,184,184
+I alt,Sønderborg,2024,189,189
+I alt,Sønderborg,2025,168,168
+I alt,Tønder,2021,72,72
+I alt,Tønder,2022,67,67
+I alt,Tønder,2023,76,76
+I alt,Tønder,2024,80,80
+I alt,Tønder,2025,76,76
+I alt,Varde,2021,249,249
+I alt,Varde,2022,285,285
+I alt,Varde,2023,249,249
+I alt,Varde,2024,130,130
+I alt,Varde,2025,242,242
+I alt,Vejen,2021,195,195
+I alt,Vejen,2022,205,205
+I alt,Vejen,2023,225,225
+I alt,Vejen,2024,242,242
+I alt,Vejen,2025,243,243
+I alt,Vejle,2021,524,524
+I alt,Vejle,2022,566,566
+I alt,Vejle,2023,577,577
+I alt,Vejle,2024,574,574
+I alt,Vejle,2025,564,564
+I alt,Aabenraa,2021,629,629
+I alt,Aabenraa,2022,711,711
+I alt,Aabenraa,2023,725,725
+I alt,Aabenraa,2024,686,686
+I alt,Aabenraa,2025,617,617
+I alt,Favrskov,2021,63,63
+I alt,Favrskov,2022,67,67
+I alt,Favrskov,2023,66,66
+I alt,Favrskov,2024,70,70
+I alt,Favrskov,2025,67,67
+I alt,Hedensted,2021,163,163
+I alt,Hedensted,2022,187,187
+I alt,Hedensted,2023,177,177
+I alt,Hedensted,2024,159,159
+I alt,Hedensted,2025,62,62
+I alt,Horsens,2021,553,553
+I alt,Horsens,2022,564,564
+I alt,Horsens,2023,566,566
+I alt,Horsens,2024,621,621
+I alt,Horsens,2025,617,617
+I alt,Norddjurs,2021,122,122
+I alt,Norddjurs,2022,150,150
+I alt,Norddjurs,2023,151,151
+I alt,Norddjurs,2024,151,151
+I alt,Norddjurs,2025,158,158
+I alt,Odder,2021,110,110
+I alt,Odder,2022,116,116
+I alt,Odder,2023,105,105
+I alt,Odder,2024,43,43
+I alt,Odder,2025,41,41
+I alt,Randers,2021,301,301
+I alt,Randers,2022,314,314
+I alt,Randers,2023,316,316
+I alt,Randers,2024,320,320
+I alt,Randers,2025,319,319
+I alt,Samsø,2021,40,40
+I alt,Samsø,2022,44,44
+I alt,Samsø,2023,43,43
+I alt,Samsø,2024,35,35
+I alt,Samsø,2025,0,0
+I alt,Silkeborg,2021,419,419
+I alt,Silkeborg,2022,457,457
+I alt,Silkeborg,2023,503,503
+I alt,Silkeborg,2024,563,563
+I alt,Silkeborg,2025,561,561
+I alt,Skanderborg,2021,306,306
+I alt,Skanderborg,2022,316,316
+I alt,Skanderborg,2023,370,370
+I alt,Skanderborg,2024,364,364
+I alt,Skanderborg,2025,407,407
+I alt,Syddjurs,2021,290,290
+I alt,Syddjurs,2022,307,307
+I alt,Syddjurs,2023,318,318
+I alt,Syddjurs,2024,325,325
+I alt,Syddjurs,2025,329,329
+I alt,Aarhus,2021,500,500
+I alt,Aarhus,2022,497,497
+I alt,Aarhus,2023,504,504
+I alt,Aarhus,2024,509,509
+I alt,Aarhus,2025,0,0
+I alt,Herning,2021,409,409
+I alt,Herning,2022,416,416
+I alt,Herning,2023,425,425
+I alt,Herning,2024,424,424
+I alt,Herning,2025,431,431
+I alt,Holstebro,2021,265,265
+I alt,Holstebro,2022,327,327
+I alt,Holstebro,2023,233,233
+I alt,Holstebro,2024,234,234
+I alt,Holstebro,2025,240,240
+I alt,Ikast-Brande,2021,209,209
+I alt,Ikast-Brande,2022,219,219
+I alt,Ikast-Brande,2023,214,214
+I alt,Ikast-Brande,2024,213,213
+I alt,Ikast-Brande,2025,223,223
+I alt,Lemvig,2021,139,139
+I alt,Lemvig,2022,135,135
+I alt,Lemvig,2023,134,134
+I alt,Lemvig,2024,122,122
+I alt,Lemvig,2025,110,110
+I alt,Ringkøbing-Skjern,2021,436,436
+I alt,Ringkøbing-Skjern,2022,583,583
+I alt,Ringkøbing-Skjern,2023,593,593
+I alt,Ringkøbing-Skjern,2024,582,582
+I alt,Ringkøbing-Skjern,2025,531,531
+I alt,Skive,2021,99,99
+I alt,Skive,2022,130,130
+I alt,Skive,2023,132,132
+I alt,Skive,2024,133,133
+I alt,Skive,2025,117,117
+I alt,Struer,2021,21,21
+I alt,Struer,2022,44,44
+I alt,Struer,2023,47,47
+I alt,Struer,2024,51,51
+I alt,Struer,2025,51,51
+I alt,Viborg,2021,624,624
+I alt,Viborg,2022,603,603
+I alt,Viborg,2023,602,602
+I alt,Viborg,2024,596,596
+I alt,Viborg,2025,603,603
+I alt,Brønderslev,2021,231,231
+I alt,Brønderslev,2022,199,199
+I alt,Brønderslev,2023,138,138
+I alt,Brønderslev,2024,106,106
+I alt,Brønderslev,2025,102,102
+I alt,Frederikshavn,2021,120,120
+I alt,Frederikshavn,2022,125,125
+I alt,Frederikshavn,2023,102,102
+I alt,Frederikshavn,2024,102,102
+I alt,Frederikshavn,2025,110,110
+I alt,Hjørring,2021,430,430
+I alt,Hjørring,2022,437,437
+I alt,Hjørring,2023,419,419
+I alt,Hjørring,2024,335,335
+I alt,Hjørring,2025,300,300
+I alt,Jammerbugt,2021,458,458
+I alt,Jammerbugt,2022,468,468
+I alt,Jammerbugt,2023,446,446
+I alt,Jammerbugt,2024,423,423
+I alt,Jammerbugt,2025,400,400
+I alt,Læsø,2021,0,0
+I alt,Læsø,2022,0,0
+I alt,Læsø,2023,0,0
+I alt,Læsø,2024,0,0
+I alt,Læsø,2025,0,0
+I alt,Mariagerfjord,2021,185,185
+I alt,Mariagerfjord,2022,217,217
+I alt,Mariagerfjord,2023,245,245
+I alt,Mariagerfjord,2024,255,255
+I alt,Mariagerfjord,2025,250,250
+I alt,Morsø,2021,313,313
+I alt,Morsø,2022,322,322
+I alt,Morsø,2023,328,328
+I alt,Morsø,2024,314,314
+I alt,Morsø,2025,303,303
+I alt,Rebild,2021,123,123
+I alt,Rebild,2022,112,112
+I alt,Rebild,2023,124,124
+I alt,Rebild,2024,148,148
+I alt,Rebild,2025,164,164
+I alt,Thisted,2021,600,600
+I alt,Thisted,2022,596,596
+I alt,Thisted,2023,600,600
+I alt,Thisted,2024,567,567
+I alt,Thisted,2025,558,558
+I alt,Vesthimmerlands,2021,192,192
+I alt,Vesthimmerlands,2022,215,215
+I alt,Vesthimmerlands,2023,226,226
+I alt,Vesthimmerlands,2024,223,223
+I alt,Vesthimmerlands,2025,206,206
+I alt,Aalborg,2021,601,601
+I alt,Aalborg,2022,594,594
+I alt,Aalborg,2023,529,529
+I alt,Aalborg,2024,495,495
+I alt,Aalborg,2025,521,521
+Daginstitution 0-2 år,København,2021,531,531
+Daginstitution 0-2 år,København,2022,568,568
+Daginstitution 0-2 år,København,2023,596,596
+Daginstitution 0-2 år,København,2024,632,632
+Daginstitution 0-2 år,København,2025,654,654
+Daginstitution 0-2 år,Frederiksberg,2021,154,154
+Daginstitution 0-2 år,Frederiksberg,2022,142,142
+Daginstitution 0-2 år,Frederiksberg,2023,136,136
+Daginstitution 0-2 år,Frederiksberg,2024,129,129
+Daginstitution 0-2 år,Frederiksberg,2025,70,70
+Daginstitution 0-2 år,Dragør,2021,42,42
+Daginstitution 0-2 år,Dragør,2022,44,44
+Daginstitution 0-2 år,Dragør,2023,53,53
+Daginstitution 0-2 år,Dragør,2024,52,52
+Daginstitution 0-2 år,Dragør,2025,50,50
+Daginstitution 0-2 år,Tårnby,2021,26,26
+Daginstitution 0-2 år,Tårnby,2022,26,26
+Daginstitution 0-2 år,Tårnby,2023,28,28
+Daginstitution 0-2 år,Tårnby,2024,0,0
+Daginstitution 0-2 år,Tårnby,2025,0,0
+Daginstitution 0-2 år,Albertslund,2021,0,0
+Daginstitution 0-2 år,Albertslund,2022,0,0
+Daginstitution 0-2 år,Albertslund,2023,0,0
+Daginstitution 0-2 år,Albertslund,2024,0,0
+Daginstitution 0-2 år,Albertslund,2025,0,0
+Daginstitution 0-2 år,Ballerup,2021,3,3
+Daginstitution 0-2 år,Ballerup,2022,3,3
+Daginstitution 0-2 år,Ballerup,2023,2,2
+Daginstitution 0-2 år,Ballerup,2024,7,7
+Daginstitution 0-2 år,Ballerup,2025,8,8
+Daginstitution 0-2 år,Brøndby,2021,6,6
+Daginstitution 0-2 år,Brøndby,2022,7,7
+Daginstitution 0-2 år,Brøndby,2023,7,7
+Daginstitution 0-2 år,Brøndby,2024,8,8
+Daginstitution 0-2 år,Brøndby,2025,8,8
+Daginstitution 0-2 år,Gentofte,2021,19,19
+Daginstitution 0-2 år,Gentofte,2022,26,26
+Daginstitution 0-2 år,Gentofte,2023,26,26
+Daginstitution 0-2 år,Gentofte,2024,27,27
+Daginstitution 0-2 år,Gentofte,2025,24,24
+Daginstitution 0-2 år,Gladsaxe,2021,2,2
+Daginstitution 0-2 år,Gladsaxe,2022,3,3
+Daginstitution 0-2 år,Gladsaxe,2023,21,21
+Daginstitution 0-2 år,Gladsaxe,2024,25,25
+Daginstitution 0-2 år,Gladsaxe,2025,22,22
+Daginstitution 0-2 år,Glostrup,2021,25,25
+Daginstitution 0-2 år,Glostrup,2022,26,26
+Daginstitution 0-2 år,Glostrup,2023,25,25
+Daginstitution 0-2 år,Glostrup,2024,22,22
+Daginstitution 0-2 år,Glostrup,2025,24,24
+Daginstitution 0-2 år,Herlev,2021,0,0
+Daginstitution 0-2 år,Herlev,2022,0,0
+Daginstitution 0-2 år,Herlev,2023,0,0
+Daginstitution 0-2 år,Herlev,2024,0,0
+Daginstitution 0-2 år,Herlev,2025,0,0
+Daginstitution 0-2 år,Hvidovre,2021,0,0
+Daginstitution 0-2 år,Hvidovre,2022,0,0
+Daginstitution 0-2 år,Hvidovre,2023,0,0
+Daginstitution 0-2 år,Hvidovre,2024,0,0
+Daginstitution 0-2 år,Hvidovre,2025,0,0
+Daginstitution 0-2 år,Høje-Taastrup,2021,7,7
+Daginstitution 0-2 år,Høje-Taastrup,2022,11,11
+Daginstitution 0-2 år,Høje-Taastrup,2023,15,15
+Daginstitution 0-2 år,Høje-Taastrup,2024,14,14
+Daginstitution 0-2 år,Høje-Taastrup,2025,16,16
+Daginstitution 0-2 år,Ishøj,2021,0,0
+Daginstitution 0-2 år,Ishøj,2022,0,0
+Daginstitution 0-2 år,Ishøj,2023,0,0
+Daginstitution 0-2 år,Ishøj,2024,0,0
+Daginstitution 0-2 år,Ishøj,2025,0,0
+Daginstitution 0-2 år,Lyngby-Taarbæk,2021,26,26
+Daginstitution 0-2 år,Lyngby-Taarbæk,2022,0,0
+Daginstitution 0-2 år,Lyngby-Taarbæk,2023,3,3
+Daginstitution 0-2 år,Lyngby-Taarbæk,2024,4,4
+Daginstitution 0-2 år,Lyngby-Taarbæk,2025,5,5
+Daginstitution 0-2 år,Rødovre,2021,0,0
+Daginstitution 0-2 år,Rødovre,2022,0,0
+Daginstitution 0-2 år,Rødovre,2023,10,10
+Daginstitution 0-2 år,Rødovre,2024,11,11
+Daginstitution 0-2 år,Rødovre,2025,11,11
+Daginstitution 0-2 år,Vallensbæk,2021,0,0
+Daginstitution 0-2 år,Vallensbæk,2022,0,0
+Daginstitution 0-2 år,Vallensbæk,2023,0,0
+Daginstitution 0-2 år,Vallensbæk,2024,0,0
+Daginstitution 0-2 år,Vallensbæk,2025,0,0
+Daginstitution 0-2 år,Allerød,2021,16,16
+Daginstitution 0-2 år,Allerød,2022,18,18
+Daginstitution 0-2 år,Allerød,2023,19,19
+Daginstitution 0-2 år,Allerød,2024,21,21
+Daginstitution 0-2 år,Allerød,2025,21,21
+Daginstitution 0-2 år,Egedal,2021,34,34
+Daginstitution 0-2 år,Egedal,2022,28,28
+Daginstitution 0-2 år,Egedal,2023,33,33
+Daginstitution 0-2 år,Egedal,2024,34,34
+Daginstitution 0-2 år,Egedal,2025,33,33
+Daginstitution 0-2 år,Fredensborg,2021,51,51
+Daginstitution 0-2 år,Fredensborg,2022,67,67
+Daginstitution 0-2 år,Fredensborg,2023,65,65
+Daginstitution 0-2 år,Fredensborg,2024,59,59
+Daginstitution 0-2 år,Fredensborg,2025,65,65
+Daginstitution 0-2 år,Frederikssund,2021,27,27
+Daginstitution 0-2 år,Frederikssund,2022,27,27
+Daginstitution 0-2 år,Frederikssund,2023,25,25
+Daginstitution 0-2 år,Frederikssund,2024,21,21
+Daginstitution 0-2 år,Frederikssund,2025,22,22
+Daginstitution 0-2 år,Furesø,2021,13,13
+Daginstitution 0-2 år,Furesø,2022,9,9
+Daginstitution 0-2 år,Furesø,2023,10,10
+Daginstitution 0-2 år,Furesø,2024,7,7
+Daginstitution 0-2 år,Furesø,2025,6,6
+Daginstitution 0-2 år,Gribskov,2021,76,76
+Daginstitution 0-2 år,Gribskov,2022,78,78
+Daginstitution 0-2 år,Gribskov,2023,100,100
+Daginstitution 0-2 år,Gribskov,2024,55,55
+Daginstitution 0-2 år,Gribskov,2025,54,54
+Daginstitution 0-2 år,Halsnæs,2021,12,12
+Daginstitution 0-2 år,Halsnæs,2022,12,12
+Daginstitution 0-2 år,Halsnæs,2023,12,12
+Daginstitution 0-2 år,Halsnæs,2024,19,19
+Daginstitution 0-2 år,Halsnæs,2025,21,21
+Daginstitution 0-2 år,Helsingør,2021,98,98
+Daginstitution 0-2 år,Helsingør,2022,76,76
+Daginstitution 0-2 år,Helsingør,2023,78,78
+Daginstitution 0-2 år,Helsingør,2024,72,72
+Daginstitution 0-2 år,Helsingør,2025,70,70
+Daginstitution 0-2 år,Hillerød,2021,32,32
+Daginstitution 0-2 år,Hillerød,2022,33,33
+Daginstitution 0-2 år,Hillerød,2023,34,34
+Daginstitution 0-2 år,Hillerød,2024,36,36
+Daginstitution 0-2 år,Hillerød,2025,31,31
+Daginstitution 0-2 år,Hørsholm,2021,91,91
+Daginstitution 0-2 år,Hørsholm,2022,94,94
+Daginstitution 0-2 år,Hørsholm,2023,35,35
+Daginstitution 0-2 år,Hørsholm,2024,42,42
+Daginstitution 0-2 år,Hørsholm,2025,64,64
+Daginstitution 0-2 år,Rudersdal,2021,20,20
+Daginstitution 0-2 år,Rudersdal,2022,21,21
+Daginstitution 0-2 år,Rudersdal,2023,25,25
+Daginstitution 0-2 år,Rudersdal,2024,29,29
+Daginstitution 0-2 år,Rudersdal,2025,39,39
+Daginstitution 0-2 år,Bornholm,2021,103,103
+Daginstitution 0-2 år,Bornholm,2022,89,89
+Daginstitution 0-2 år,Bornholm,2023,97,97
+Daginstitution 0-2 år,Bornholm,2024,95,95
+Daginstitution 0-2 år,Bornholm,2025,100,100
+Daginstitution 0-2 år,Greve,2021,31,31
+Daginstitution 0-2 år,Greve,2022,34,34
+Daginstitution 0-2 år,Greve,2023,31,31
+Daginstitution 0-2 år,Greve,2024,78,78
+Daginstitution 0-2 år,Greve,2025,88,88
+Daginstitution 0-2 år,Køge,2021,84,84
+Daginstitution 0-2 år,Køge,2022,84,84
+Daginstitution 0-2 år,Køge,2023,48,48
+Daginstitution 0-2 år,Køge,2024,0,0
+Daginstitution 0-2 år,Køge,2025,0,0
+Daginstitution 0-2 år,Lejre,2021,39,39
+Daginstitution 0-2 år,Lejre,2022,41,41
+Daginstitution 0-2 år,Lejre,2023,37,37
+Daginstitution 0-2 år,Lejre,2024,38,38
+Daginstitution 0-2 år,Lejre,2025,40,40
+Daginstitution 0-2 år,Roskilde,2021,99,99
+Daginstitution 0-2 år,Roskilde,2022,146,146
+Daginstitution 0-2 år,Roskilde,2023,149,149
+Daginstitution 0-2 år,Roskilde,2024,143,143
+Daginstitution 0-2 år,Roskilde,2025,153,153
+Daginstitution 0-2 år,Solrød,2021,23,23
+Daginstitution 0-2 år,Solrød,2022,21,21
+Daginstitution 0-2 år,Solrød,2023,21,21
+Daginstitution 0-2 år,Solrød,2024,25,25
+Daginstitution 0-2 år,Solrød,2025,25,25
+Daginstitution 0-2 år,Faxe,2021,7,7
+Daginstitution 0-2 år,Faxe,2022,7,7
+Daginstitution 0-2 år,Faxe,2023,6,6
+Daginstitution 0-2 år,Faxe,2024,5,5
+Daginstitution 0-2 år,Faxe,2025,6,6
+Daginstitution 0-2 år,Guldborgsund,2021,76,76
+Daginstitution 0-2 år,Guldborgsund,2022,78,78
+Daginstitution 0-2 år,Guldborgsund,2023,70,70
+Daginstitution 0-2 år,Guldborgsund,2024,79,79
+Daginstitution 0-2 år,Guldborgsund,2025,79,79
+Daginstitution 0-2 år,Holbæk,2021,207,207
+Daginstitution 0-2 år,Holbæk,2022,189,189
+Daginstitution 0-2 år,Holbæk,2023,218,218
+Daginstitution 0-2 år,Holbæk,2024,209,209
+Daginstitution 0-2 år,Holbæk,2025,198,198
+Daginstitution 0-2 år,Kalundborg,2021,25,25
+Daginstitution 0-2 år,Kalundborg,2022,23,23
+Daginstitution 0-2 år,Kalundborg,2023,26,26
+Daginstitution 0-2 år,Kalundborg,2024,27,27
+Daginstitution 0-2 år,Kalundborg,2025,26,26
+Daginstitution 0-2 år,Lolland,2021,31,31
+Daginstitution 0-2 år,Lolland,2022,33,33
+Daginstitution 0-2 år,Lolland,2023,33,33
+Daginstitution 0-2 år,Lolland,2024,39,39
+Daginstitution 0-2 år,Lolland,2025,37,37
+Daginstitution 0-2 år,Næstved,2021,87,87
+Daginstitution 0-2 år,Næstved,2022,85,85
+Daginstitution 0-2 år,Næstved,2023,82,82
+Daginstitution 0-2 år,Næstved,2024,86,86
+Daginstitution 0-2 år,Næstved,2025,81,81
+Daginstitution 0-2 år,Odsherred,2021,24,24
+Daginstitution 0-2 år,Odsherred,2022,25,25
+Daginstitution 0-2 år,Odsherred,2023,25,25
+Daginstitution 0-2 år,Odsherred,2024,26,26
+Daginstitution 0-2 år,Odsherred,2025,26,26
+Daginstitution 0-2 år,Ringsted,2021,24,24
+Daginstitution 0-2 år,Ringsted,2022,24,24
+Daginstitution 0-2 år,Ringsted,2023,24,24
+Daginstitution 0-2 år,Ringsted,2024,25,25
+Daginstitution 0-2 år,Ringsted,2025,26,26
+Daginstitution 0-2 år,Slagelse,2021,53,53
+Daginstitution 0-2 år,Slagelse,2022,64,64
+Daginstitution 0-2 år,Slagelse,2023,42,42
+Daginstitution 0-2 år,Slagelse,2024,54,54
+Daginstitution 0-2 år,Slagelse,2025,47,47
+Daginstitution 0-2 år,Sorø,2021,19,19
+Daginstitution 0-2 år,Sorø,2022,19,19
+Daginstitution 0-2 år,Sorø,2023,27,27
+Daginstitution 0-2 år,Sorø,2024,28,28
+Daginstitution 0-2 år,Sorø,2025,31,31
+Daginstitution 0-2 år,Stevns,2021,41,41
+Daginstitution 0-2 år,Stevns,2022,36,36
+Daginstitution 0-2 år,Stevns,2023,37,37
+Daginstitution 0-2 år,Stevns,2024,38,38
+Daginstitution 0-2 år,Stevns,2025,37,37
+Daginstitution 0-2 år,Vordingborg,2021,68,68
+Daginstitution 0-2 år,Vordingborg,2022,69,69
+Daginstitution 0-2 år,Vordingborg,2023,45,45
+Daginstitution 0-2 år,Vordingborg,2024,49,49
+Daginstitution 0-2 år,Vordingborg,2025,51,51
+Daginstitution 0-2 år,Assens,2021,126,126
+Daginstitution 0-2 år,Assens,2022,116,116
+Daginstitution 0-2 år,Assens,2023,128,128
+Daginstitution 0-2 år,Assens,2024,145,145
+Daginstitution 0-2 år,Assens,2025,145,145
+Daginstitution 0-2 år,Faaborg-Midtfyn,2021,119,119
+Daginstitution 0-2 år,Faaborg-Midtfyn,2022,119,119
+Daginstitution 0-2 år,Faaborg-Midtfyn,2023,124,124
+Daginstitution 0-2 år,Faaborg-Midtfyn,2024,117,117
+Daginstitution 0-2 år,Faaborg-Midtfyn,2025,126,126
+Daginstitution 0-2 år,Kerteminde,2021,28,28
+Daginstitution 0-2 år,Kerteminde,2022,27,27
+Daginstitution 0-2 år,Kerteminde,2023,29,29
+Daginstitution 0-2 år,Kerteminde,2024,30,30
+Daginstitution 0-2 år,Kerteminde,2025,27,27
+Daginstitution 0-2 år,Langeland,2021,24,24
+Daginstitution 0-2 år,Langeland,2022,30,30
+Daginstitution 0-2 år,Langeland,2023,24,24
+Daginstitution 0-2 år,Langeland,2024,24,24
+Daginstitution 0-2 år,Langeland,2025,23,23
+Daginstitution 0-2 år,Middelfart,2021,52,52
+Daginstitution 0-2 år,Middelfart,2022,56,56
+Daginstitution 0-2 år,Middelfart,2023,57,57
+Daginstitution 0-2 år,Middelfart,2024,62,62
+Daginstitution 0-2 år,Middelfart,2025,66,66
+Daginstitution 0-2 år,Nordfyns,2021,31,31
+Daginstitution 0-2 år,Nordfyns,2022,31,31
+Daginstitution 0-2 år,Nordfyns,2023,30,30
+Daginstitution 0-2 år,Nordfyns,2024,33,33
+Daginstitution 0-2 år,Nordfyns,2025,33,33
+Daginstitution 0-2 år,Nyborg,2021,43,43
+Daginstitution 0-2 år,Nyborg,2022,38,38
+Daginstitution 0-2 år,Nyborg,2023,42,42
+Daginstitution 0-2 år,Nyborg,2024,39,39
+Daginstitution 0-2 år,Nyborg,2025,34,34
+Daginstitution 0-2 år,Odense,2021,216,216
+Daginstitution 0-2 år,Odense,2022,237,237
+Daginstitution 0-2 år,Odense,2023,286,286
+Daginstitution 0-2 år,Odense,2024,292,292
+Daginstitution 0-2 år,Odense,2025,294,294
+Daginstitution 0-2 år,Svendborg,2021,96,96
+Daginstitution 0-2 år,Svendborg,2022,99,99
+Daginstitution 0-2 år,Svendborg,2023,101,101
+Daginstitution 0-2 år,Svendborg,2024,99,99
+Daginstitution 0-2 år,Svendborg,2025,104,104
+Daginstitution 0-2 år,Ærø,2021,0,0
+Daginstitution 0-2 år,Ærø,2022,0,0
+Daginstitution 0-2 år,Ærø,2023,0,0
+Daginstitution 0-2 år,Ærø,2024,0,0
+Daginstitution 0-2 år,Ærø,2025,0,0
+Daginstitution 0-2 år,Billund,2021,8,8
+Daginstitution 0-2 år,Billund,2022,9,9
+Daginstitution 0-2 år,Billund,2023,11,11
+Daginstitution 0-2 år,Billund,2024,12,12
+Daginstitution 0-2 år,Billund,2025,10,10
+Daginstitution 0-2 år,Esbjerg,2021,145,145
+Daginstitution 0-2 år,Esbjerg,2022,163,163
+Daginstitution 0-2 år,Esbjerg,2023,164,164
+Daginstitution 0-2 år,Esbjerg,2024,141,141
+Daginstitution 0-2 år,Esbjerg,2025,135,135
+Daginstitution 0-2 år,Fanø,2021,0,0
+Daginstitution 0-2 år,Fanø,2022,0,0
+Daginstitution 0-2 år,Fanø,2023,0,0
+Daginstitution 0-2 år,Fanø,2024,0,0
+Daginstitution 0-2 år,Fanø,2025,0,0
+Daginstitution 0-2 år,Fredericia,2021,126,126
+Daginstitution 0-2 år,Fredericia,2022,138,138
+Daginstitution 0-2 år,Fredericia,2023,149,149
+Daginstitution 0-2 år,Fredericia,2024,160,160
+Daginstitution 0-2 år,Fredericia,2025,153,153
+Daginstitution 0-2 år,Haderslev,2021,37,37
+Daginstitution 0-2 år,Haderslev,2022,38,38
+Daginstitution 0-2 år,Haderslev,2023,0,0
+Daginstitution 0-2 år,Haderslev,2024,0,0
+Daginstitution 0-2 år,Haderslev,2025,4,4
+Daginstitution 0-2 år,Kolding,2021,72,72
+Daginstitution 0-2 år,Kolding,2022,75,75
+Daginstitution 0-2 år,Kolding,2023,80,80
+Daginstitution 0-2 år,Kolding,2024,75,75
+Daginstitution 0-2 år,Kolding,2025,82,82
+Daginstitution 0-2 år,Sønderborg,2021,4,4
+Daginstitution 0-2 år,Sønderborg,2022,5,5
+Daginstitution 0-2 år,Sønderborg,2023,13,13
+Daginstitution 0-2 år,Sønderborg,2024,8,8
+Daginstitution 0-2 år,Sønderborg,2025,1,1
+Daginstitution 0-2 år,Tønder,2021,22,22
+Daginstitution 0-2 år,Tønder,2022,22,22
+Daginstitution 0-2 år,Tønder,2023,20,20
+Daginstitution 0-2 år,Tønder,2024,21,21
+Daginstitution 0-2 år,Tønder,2025,19,19
+Daginstitution 0-2 år,Varde,2021,51,51
+Daginstitution 0-2 år,Varde,2022,85,85
+Daginstitution 0-2 år,Varde,2023,26,26
+Daginstitution 0-2 år,Varde,2024,17,17
+Daginstitution 0-2 år,Varde,2025,53,53
+Daginstitution 0-2 år,Vejen,2021,0,0
+Daginstitution 0-2 år,Vejen,2022,0,0
+Daginstitution 0-2 år,Vejen,2023,0,0
+Daginstitution 0-2 år,Vejen,2024,0,0
+Daginstitution 0-2 år,Vejen,2025,0,0
+Daginstitution 0-2 år,Vejle,2021,165,165
+Daginstitution 0-2 år,Vejle,2022,169,169
+Daginstitution 0-2 år,Vejle,2023,160,160
+Daginstitution 0-2 år,Vejle,2024,163,163
+Daginstitution 0-2 år,Vejle,2025,158,158
+Daginstitution 0-2 år,Aabenraa,2021,148,148
+Daginstitution 0-2 år,Aabenraa,2022,154,154
+Daginstitution 0-2 år,Aabenraa,2023,175,175
+Daginstitution 0-2 år,Aabenraa,2024,168,168
+Daginstitution 0-2 år,Aabenraa,2025,148,148
+Daginstitution 0-2 år,Favrskov,2021,9,9
+Daginstitution 0-2 år,Favrskov,2022,9,9
+Daginstitution 0-2 år,Favrskov,2023,10,10
+Daginstitution 0-2 år,Favrskov,2024,10,10
+Daginstitution 0-2 år,Favrskov,2025,10,10
+Daginstitution 0-2 år,Hedensted,2021,27,27
+Daginstitution 0-2 år,Hedensted,2022,36,36
+Daginstitution 0-2 år,Hedensted,2023,37,37
+Daginstitution 0-2 år,Hedensted,2024,37,37
+Daginstitution 0-2 år,Hedensted,2025,11,11
+Daginstitution 0-2 år,Horsens,2021,148,148
+Daginstitution 0-2 år,Horsens,2022,129,129
+Daginstitution 0-2 år,Horsens,2023,158,158
+Daginstitution 0-2 år,Horsens,2024,176,176
+Daginstitution 0-2 år,Horsens,2025,167,167
+Daginstitution 0-2 år,Norddjurs,2021,35,35
+Daginstitution 0-2 år,Norddjurs,2022,53,53
+Daginstitution 0-2 år,Norddjurs,2023,48,48
+Daginstitution 0-2 år,Norddjurs,2024,50,50
+Daginstitution 0-2 år,Norddjurs,2025,51,51
+Daginstitution 0-2 år,Odder,2021,29,29
+Daginstitution 0-2 år,Odder,2022,27,27
+Daginstitution 0-2 år,Odder,2023,23,23
+Daginstitution 0-2 år,Odder,2024,0,0
+Daginstitution 0-2 år,Odder,2025,0,0
+Daginstitution 0-2 år,Randers,2021,83,83
+Daginstitution 0-2 år,Randers,2022,80,80
+Daginstitution 0-2 år,Randers,2023,87,87
+Daginstitution 0-2 år,Randers,2024,91,91
+Daginstitution 0-2 år,Randers,2025,91,91
+Daginstitution 0-2 år,Samsø,2021,0,0
+Daginstitution 0-2 år,Samsø,2022,0,0
+Daginstitution 0-2 år,Samsø,2023,0,0
+Daginstitution 0-2 år,Samsø,2024,0,0
+Daginstitution 0-2 år,Samsø,2025,0,0
+Daginstitution 0-2 år,Silkeborg,2021,108,108
+Daginstitution 0-2 år,Silkeborg,2022,105,105
+Daginstitution 0-2 år,Silkeborg,2023,107,107
+Daginstitution 0-2 år,Silkeborg,2024,138,138
+Daginstitution 0-2 år,Silkeborg,2025,137,137
+Daginstitution 0-2 år,Skanderborg,2021,73,73
+Daginstitution 0-2 år,Skanderborg,2022,72,72
+Daginstitution 0-2 år,Skanderborg,2023,66,66
+Daginstitution 0-2 år,Skanderborg,2024,71,71
+Daginstitution 0-2 år,Skanderborg,2025,78,78
+Daginstitution 0-2 år,Syddjurs,2021,86,86
+Daginstitution 0-2 år,Syddjurs,2022,83,83
+Daginstitution 0-2 år,Syddjurs,2023,90,90
+Daginstitution 0-2 år,Syddjurs,2024,88,88
+Daginstitution 0-2 år,Syddjurs,2025,90,90
+Daginstitution 0-2 år,Aarhus,2021,110,110
+Daginstitution 0-2 år,Aarhus,2022,110,110
+Daginstitution 0-2 år,Aarhus,2023,116,116
+Daginstitution 0-2 år,Aarhus,2024,114,114
+Daginstitution 0-2 år,Aarhus,2025,0,0
+Daginstitution 0-2 år,Herning,2021,100,100
+Daginstitution 0-2 år,Herning,2022,106,106
+Daginstitution 0-2 år,Herning,2023,114,114
+Daginstitution 0-2 år,Herning,2024,108,108
+Daginstitution 0-2 år,Herning,2025,111,111
+Daginstitution 0-2 år,Holstebro,2021,43,43
+Daginstitution 0-2 år,Holstebro,2022,66,66
+Daginstitution 0-2 år,Holstebro,2023,46,46
+Daginstitution 0-2 år,Holstebro,2024,50,50
+Daginstitution 0-2 år,Holstebro,2025,51,51
+Daginstitution 0-2 år,Ikast-Brande,2021,42,42
+Daginstitution 0-2 år,Ikast-Brande,2022,44,44
+Daginstitution 0-2 år,Ikast-Brande,2023,43,43
+Daginstitution 0-2 år,Ikast-Brande,2024,45,45
+Daginstitution 0-2 år,Ikast-Brande,2025,45,45
+Daginstitution 0-2 år,Lemvig,2021,37,37
+Daginstitution 0-2 år,Lemvig,2022,36,36
+Daginstitution 0-2 år,Lemvig,2023,25,25
+Daginstitution 0-2 år,Lemvig,2024,28,28
+Daginstitution 0-2 år,Lemvig,2025,26,26
+Daginstitution 0-2 år,Ringkøbing-Skjern,2021,79,79
+Daginstitution 0-2 år,Ringkøbing-Skjern,2022,79,79
+Daginstitution 0-2 år,Ringkøbing-Skjern,2023,77,77
+Daginstitution 0-2 år,Ringkøbing-Skjern,2024,73,73
+Daginstitution 0-2 år,Ringkøbing-Skjern,2025,77,77
+Daginstitution 0-2 år,Skive,2021,30,30
+Daginstitution 0-2 år,Skive,2022,51,51
+Daginstitution 0-2 år,Skive,2023,46,46
+Daginstitution 0-2 år,Skive,2024,47,47
+Daginstitution 0-2 år,Skive,2025,44,44
+Daginstitution 0-2 år,Struer,2021,0,0
+Daginstitution 0-2 år,Struer,2022,0,0
+Daginstitution 0-2 år,Struer,2023,0,0
+Daginstitution 0-2 år,Struer,2024,0,0
+Daginstitution 0-2 år,Struer,2025,0,0
+Daginstitution 0-2 år,Viborg,2021,167,167
+Daginstitution 0-2 år,Viborg,2022,172,172
+Daginstitution 0-2 år,Viborg,2023,178,178
+Daginstitution 0-2 år,Viborg,2024,169,169
+Daginstitution 0-2 år,Viborg,2025,169,169
+Daginstitution 0-2 år,Brønderslev,2021,45,45
+Daginstitution 0-2 år,Brønderslev,2022,36,36
+Daginstitution 0-2 år,Brønderslev,2023,28,28
+Daginstitution 0-2 år,Brønderslev,2024,4,4
+Daginstitution 0-2 år,Brønderslev,2025,0,0
+Daginstitution 0-2 år,Frederikshavn,2021,37,37
+Daginstitution 0-2 år,Frederikshavn,2022,42,42
+Daginstitution 0-2 år,Frederikshavn,2023,31,31
+Daginstitution 0-2 år,Frederikshavn,2024,33,33
+Daginstitution 0-2 år,Frederikshavn,2025,33,33
+Daginstitution 0-2 år,Hjørring,2021,91,91
+Daginstitution 0-2 år,Hjørring,2022,93,93
+Daginstitution 0-2 år,Hjørring,2023,71,71
+Daginstitution 0-2 år,Hjørring,2024,62,62
+Daginstitution 0-2 år,Hjørring,2025,61,61
+Daginstitution 0-2 år,Jammerbugt,2021,219,219
+Daginstitution 0-2 år,Jammerbugt,2022,219,219
+Daginstitution 0-2 år,Jammerbugt,2023,218,218
+Daginstitution 0-2 år,Jammerbugt,2024,221,221
+Daginstitution 0-2 år,Jammerbugt,2025,214,214
+Daginstitution 0-2 år,Læsø,2021,0,0
+Daginstitution 0-2 år,Læsø,2022,0,0
+Daginstitution 0-2 år,Læsø,2023,0,0
+Daginstitution 0-2 år,Læsø,2024,0,0
+Daginstitution 0-2 år,Læsø,2025,0,0
+Daginstitution 0-2 år,Mariagerfjord,2021,39,39
+Daginstitution 0-2 år,Mariagerfjord,2022,48,48
+Daginstitution 0-2 år,Mariagerfjord,2023,47,47
+Daginstitution 0-2 år,Mariagerfjord,2024,44,44
+Daginstitution 0-2 år,Mariagerfjord,2025,49,49
+Daginstitution 0-2 år,Morsø,2021,111,111
+Daginstitution 0-2 år,Morsø,2022,104,104
+Daginstitution 0-2 år,Morsø,2023,101,101
+Daginstitution 0-2 år,Morsø,2024,128,128
+Daginstitution 0-2 år,Morsø,2025,127,127
+Daginstitution 0-2 år,Rebild,2021,39,39
+Daginstitution 0-2 år,Rebild,2022,31,31
+Daginstitution 0-2 år,Rebild,2023,33,33
+Daginstitution 0-2 år,Rebild,2024,43,43
+Daginstitution 0-2 år,Rebild,2025,50,50
+Daginstitution 0-2 år,Thisted,2021,101,101
+Daginstitution 0-2 år,Thisted,2022,105,105
+Daginstitution 0-2 år,Thisted,2023,128,128
+Daginstitution 0-2 år,Thisted,2024,130,130
+Daginstitution 0-2 år,Thisted,2025,124,124
+Daginstitution 0-2 år,Vesthimmerlands,2021,45,45
+Daginstitution 0-2 år,Vesthimmerlands,2022,52,52
+Daginstitution 0-2 år,Vesthimmerlands,2023,59,59
+Daginstitution 0-2 år,Vesthimmerlands,2024,57,57
+Daginstitution 0-2 år,Vesthimmerlands,2025,54,54
+Daginstitution 0-2 år,Aalborg,2021,265,265
+Daginstitution 0-2 år,Aalborg,2022,268,268
+Daginstitution 0-2 år,Aalborg,2023,218,218
+Daginstitution 0-2 år,Aalborg,2024,215,215
+Daginstitution 0-2 år,Aalborg,2025,214,214
+Daginstitution 3-5 år,København,2021,1088,1088
+Daginstitution 3-5 år,København,2022,1173,1173
+Daginstitution 3-5 år,København,2023,1227,1227
+Daginstitution 3-5 år,København,2024,1302,1302
+Daginstitution 3-5 år,København,2025,1348,1348
+Daginstitution 3-5 år,Frederiksberg,2021,233,233
+Daginstitution 3-5 år,Frederiksberg,2022,215,215
+Daginstitution 3-5 år,Frederiksberg,2023,219,219
+Daginstitution 3-5 år,Frederiksberg,2024,182,182
+Daginstitution 3-5 år,Frederiksberg,2025,121,121
+Daginstitution 3-5 år,Dragør,2021,158,158
+Daginstitution 3-5 år,Dragør,2022,155,155
+Daginstitution 3-5 år,Dragør,2023,155,155
+Daginstitution 3-5 år,Dragør,2024,149,149
+Daginstitution 3-5 år,Dragør,2025,123,123
+Daginstitution 3-5 år,Tårnby,2021,28,28
+Daginstitution 3-5 år,Tårnby,2022,28,28
+Daginstitution 3-5 år,Tårnby,2023,23,23
+Daginstitution 3-5 år,Tårnby,2024,0,0
+Daginstitution 3-5 år,Tårnby,2025,0,0
+Daginstitution 3-5 år,Albertslund,2021,15,15
+Daginstitution 3-5 år,Albertslund,2022,15,15
+Daginstitution 3-5 år,Albertslund,2023,17,17
+Daginstitution 3-5 år,Albertslund,2024,19,19
+Daginstitution 3-5 år,Albertslund,2025,20,20
+Daginstitution 3-5 år,Ballerup,2021,74,74
+Daginstitution 3-5 år,Ballerup,2022,75,75
+Daginstitution 3-5 år,Ballerup,2023,83,83
+Daginstitution 3-5 år,Ballerup,2024,88,88
+Daginstitution 3-5 år,Ballerup,2025,86,86
+Daginstitution 3-5 år,Brøndby,2021,21,21
+Daginstitution 3-5 år,Brøndby,2022,17,17
+Daginstitution 3-5 år,Brøndby,2023,19,19
+Daginstitution 3-5 år,Brøndby,2024,19,19
+Daginstitution 3-5 år,Brøndby,2025,19,19
+Daginstitution 3-5 år,Gentofte,2021,91,91
+Daginstitution 3-5 år,Gentofte,2022,96,96
+Daginstitution 3-5 år,Gentofte,2023,101,101
+Daginstitution 3-5 år,Gentofte,2024,116,116
+Daginstitution 3-5 år,Gentofte,2025,117,117
+Daginstitution 3-5 år,Gladsaxe,2021,8,8
+Daginstitution 3-5 år,Gladsaxe,2022,4,4
+Daginstitution 3-5 år,Gladsaxe,2023,34,34
+Daginstitution 3-5 år,Gladsaxe,2024,29,29
+Daginstitution 3-5 år,Gladsaxe,2025,31,31
+Daginstitution 3-5 år,Glostrup,2021,69,69
+Daginstitution 3-5 år,Glostrup,2022,74,74
+Daginstitution 3-5 år,Glostrup,2023,78,78
+Daginstitution 3-5 år,Glostrup,2024,84,84
+Daginstitution 3-5 år,Glostrup,2025,80,80
+Daginstitution 3-5 år,Herlev,2021,0,0
+Daginstitution 3-5 år,Herlev,2022,0,0
+Daginstitution 3-5 år,Herlev,2023,0,0
+Daginstitution 3-5 år,Herlev,2024,0,0
+Daginstitution 3-5 år,Herlev,2025,0,0
+Daginstitution 3-5 år,Hvidovre,2021,30,30
+Daginstitution 3-5 år,Hvidovre,2022,28,28
+Daginstitution 3-5 år,Hvidovre,2023,25,25
+Daginstitution 3-5 år,Hvidovre,2024,20,20
+Daginstitution 3-5 år,Hvidovre,2025,23,23
+Daginstitution 3-5 år,Høje-Taastrup,2021,51,51
+Daginstitution 3-5 år,Høje-Taastrup,2022,52,52
+Daginstitution 3-5 år,Høje-Taastrup,2023,56,56
+Daginstitution 3-5 år,Høje-Taastrup,2024,59,59
+Daginstitution 3-5 år,Høje-Taastrup,2025,64,64
+Daginstitution 3-5 år,Ishøj,2021,0,0
+Daginstitution 3-5 år,Ishøj,2022,0,0
+Daginstitution 3-5 år,Ishøj,2023,0,0
+Daginstitution 3-5 år,Ishøj,2024,0,0
+Daginstitution 3-5 år,Ishøj,2025,0,0
+Daginstitution 3-5 år,Lyngby-Taarbæk,2021,152,152
+Daginstitution 3-5 år,Lyngby-Taarbæk,2022,108,108
+Daginstitution 3-5 år,Lyngby-Taarbæk,2023,107,107
+Daginstitution 3-5 år,Lyngby-Taarbæk,2024,146,146
+Daginstitution 3-5 år,Lyngby-Taarbæk,2025,173,173
+Daginstitution 3-5 år,Rødovre,2021,44,44
+Daginstitution 3-5 år,Rødovre,2022,46,46
+Daginstitution 3-5 år,Rødovre,2023,37,37
+Daginstitution 3-5 år,Rødovre,2024,32,32
+Daginstitution 3-5 år,Rødovre,2025,33,33
+Daginstitution 3-5 år,Vallensbæk,2021,0,0
+Daginstitution 3-5 år,Vallensbæk,2022,0,0
+Daginstitution 3-5 år,Vallensbæk,2023,0,0
+Daginstitution 3-5 år,Vallensbæk,2024,0,0
+Daginstitution 3-5 år,Vallensbæk,2025,0,0
+Daginstitution 3-5 år,Allerød,2021,60,60
+Daginstitution 3-5 år,Allerød,2022,60,60
+Daginstitution 3-5 år,Allerød,2023,58,58
+Daginstitution 3-5 år,Allerød,2024,54,54
+Daginstitution 3-5 år,Allerød,2025,55,55
+Daginstitution 3-5 år,Egedal,2021,89,89
+Daginstitution 3-5 år,Egedal,2022,90,90
+Daginstitution 3-5 år,Egedal,2023,87,87
+Daginstitution 3-5 år,Egedal,2024,83,83
+Daginstitution 3-5 år,Egedal,2025,82,82
+Daginstitution 3-5 år,Fredensborg,2021,129,129
+Daginstitution 3-5 år,Fredensborg,2022,158,158
+Daginstitution 3-5 år,Fredensborg,2023,157,157
+Daginstitution 3-5 år,Fredensborg,2024,152,152
+Daginstitution 3-5 år,Fredensborg,2025,146,146
+Daginstitution 3-5 år,Frederikssund,2021,105,105
+Daginstitution 3-5 år,Frederikssund,2022,88,88
+Daginstitution 3-5 år,Frederikssund,2023,88,88
+Daginstitution 3-5 år,Frederikssund,2024,90,90
+Daginstitution 3-5 år,Frederikssund,2025,89,89
+Daginstitution 3-5 år,Furesø,2021,43,43
+Daginstitution 3-5 år,Furesø,2022,30,30
+Daginstitution 3-5 år,Furesø,2023,18,18
+Daginstitution 3-5 år,Furesø,2024,24,24
+Daginstitution 3-5 år,Furesø,2025,20,20
+Daginstitution 3-5 år,Gribskov,2021,252,252
+Daginstitution 3-5 år,Gribskov,2022,248,248
+Daginstitution 3-5 år,Gribskov,2023,265,265
+Daginstitution 3-5 år,Gribskov,2024,335,335
+Daginstitution 3-5 år,Gribskov,2025,334,334
+Daginstitution 3-5 år,Halsnæs,2021,65,65
+Daginstitution 3-5 år,Halsnæs,2022,66,66
+Daginstitution 3-5 år,Halsnæs,2023,66,66
+Daginstitution 3-5 år,Halsnæs,2024,65,65
+Daginstitution 3-5 år,Halsnæs,2025,64,64
+Daginstitution 3-5 år,Helsingør,2021,305,305
+Daginstitution 3-5 år,Helsingør,2022,333,333
+Daginstitution 3-5 år,Helsingør,2023,353,353
+Daginstitution 3-5 år,Helsingør,2024,336,336
+Daginstitution 3-5 år,Helsingør,2025,317,317
+Daginstitution 3-5 år,Hillerød,2021,95,95
+Daginstitution 3-5 år,Hillerød,2022,91,91
+Daginstitution 3-5 år,Hillerød,2023,96,96
+Daginstitution 3-5 år,Hillerød,2024,91,91
+Daginstitution 3-5 år,Hillerød,2025,97,97
+Daginstitution 3-5 år,Hørsholm,2021,206,206
+Daginstitution 3-5 år,Hørsholm,2022,219,219
+Daginstitution 3-5 år,Hørsholm,2023,106,106
+Daginstitution 3-5 år,Hørsholm,2024,154,154
+Daginstitution 3-5 år,Hørsholm,2025,202,202
+Daginstitution 3-5 år,Rudersdal,2021,92,92
+Daginstitution 3-5 år,Rudersdal,2022,104,104
+Daginstitution 3-5 år,Rudersdal,2023,116,116
+Daginstitution 3-5 år,Rudersdal,2024,111,111
+Daginstitution 3-5 år,Rudersdal,2025,117,117
+Daginstitution 3-5 år,Bornholm,2021,302,302
+Daginstitution 3-5 år,Bornholm,2022,324,324
+Daginstitution 3-5 år,Bornholm,2023,336,336
+Daginstitution 3-5 år,Bornholm,2024,339,339
+Daginstitution 3-5 år,Bornholm,2025,336,336
+Daginstitution 3-5 år,Greve,2021,134,134
+Daginstitution 3-5 år,Greve,2022,134,134
+Daginstitution 3-5 år,Greve,2023,142,142
+Daginstitution 3-5 år,Greve,2024,177,177
+Daginstitution 3-5 år,Greve,2025,193,193
+Daginstitution 3-5 år,Køge,2021,158,158
+Daginstitution 3-5 år,Køge,2022,168,168
+Daginstitution 3-5 år,Køge,2023,80,80
+Daginstitution 3-5 år,Køge,2024,0,0
+Daginstitution 3-5 år,Køge,2025,0,0
+Daginstitution 3-5 år,Lejre,2021,206,206
+Daginstitution 3-5 år,Lejre,2022,206,206
+Daginstitution 3-5 år,Lejre,2023,172,172
+Daginstitution 3-5 år,Lejre,2024,175,175
+Daginstitution 3-5 år,Lejre,2025,171,171
+Daginstitution 3-5 år,Roskilde,2021,274,274
+Daginstitution 3-5 år,Roskilde,2022,304,304
+Daginstitution 3-5 år,Roskilde,2023,327,327
+Daginstitution 3-5 år,Roskilde,2024,331,331
+Daginstitution 3-5 år,Roskilde,2025,327,327
+Daginstitution 3-5 år,Solrød,2021,39,39
+Daginstitution 3-5 år,Solrød,2022,38,38
+Daginstitution 3-5 år,Solrød,2023,36,36
+Daginstitution 3-5 år,Solrød,2024,35,35
+Daginstitution 3-5 år,Solrød,2025,36,36
+Daginstitution 3-5 år,Faxe,2021,126,126
+Daginstitution 3-5 år,Faxe,2022,123,123
+Daginstitution 3-5 år,Faxe,2023,123,123
+Daginstitution 3-5 år,Faxe,2024,137,137
+Daginstitution 3-5 år,Faxe,2025,146,146
+Daginstitution 3-5 år,Guldborgsund,2021,249,249
+Daginstitution 3-5 år,Guldborgsund,2022,227,227
+Daginstitution 3-5 år,Guldborgsund,2023,241,241
+Daginstitution 3-5 år,Guldborgsund,2024,220,220
+Daginstitution 3-5 år,Guldborgsund,2025,221,221
+Daginstitution 3-5 år,Holbæk,2021,490,490
+Daginstitution 3-5 år,Holbæk,2022,475,475
+Daginstitution 3-5 år,Holbæk,2023,466,466
+Daginstitution 3-5 år,Holbæk,2024,481,481
+Daginstitution 3-5 år,Holbæk,2025,476,476
+Daginstitution 3-5 år,Kalundborg,2021,157,157
+Daginstitution 3-5 år,Kalundborg,2022,153,153
+Daginstitution 3-5 år,Kalundborg,2023,152,152
+Daginstitution 3-5 år,Kalundborg,2024,159,159
+Daginstitution 3-5 år,Kalundborg,2025,167,167
+Daginstitution 3-5 år,Lolland,2021,149,149
+Daginstitution 3-5 år,Lolland,2022,154,154
+Daginstitution 3-5 år,Lolland,2023,151,151
+Daginstitution 3-5 år,Lolland,2024,147,147
+Daginstitution 3-5 år,Lolland,2025,142,142
+Daginstitution 3-5 år,Næstved,2021,154,154
+Daginstitution 3-5 år,Næstved,2022,158,158
+Daginstitution 3-5 år,Næstved,2023,133,133
+Daginstitution 3-5 år,Næstved,2024,133,133
+Daginstitution 3-5 år,Næstved,2025,136,136
+Daginstitution 3-5 år,Odsherred,2021,134,134
+Daginstitution 3-5 år,Odsherred,2022,162,162
+Daginstitution 3-5 år,Odsherred,2023,163,163
+Daginstitution 3-5 år,Odsherred,2024,169,169
+Daginstitution 3-5 år,Odsherred,2025,164,164
+Daginstitution 3-5 år,Ringsted,2021,83,83
+Daginstitution 3-5 år,Ringsted,2022,57,57
+Daginstitution 3-5 år,Ringsted,2023,61,61
+Daginstitution 3-5 år,Ringsted,2024,65,65
+Daginstitution 3-5 år,Ringsted,2025,68,68
+Daginstitution 3-5 år,Slagelse,2021,223,223
+Daginstitution 3-5 år,Slagelse,2022,229,229
+Daginstitution 3-5 år,Slagelse,2023,231,231
+Daginstitution 3-5 år,Slagelse,2024,240,240
+Daginstitution 3-5 år,Slagelse,2025,212,212
+Daginstitution 3-5 år,Sorø,2021,143,143
+Daginstitution 3-5 år,Sorø,2022,152,152
+Daginstitution 3-5 år,Sorø,2023,89,89
+Daginstitution 3-5 år,Sorø,2024,88,88
+Daginstitution 3-5 år,Sorø,2025,88,88
+Daginstitution 3-5 år,Stevns,2021,91,91
+Daginstitution 3-5 år,Stevns,2022,91,91
+Daginstitution 3-5 år,Stevns,2023,94,94
+Daginstitution 3-5 år,Stevns,2024,95,95
+Daginstitution 3-5 år,Stevns,2025,101,101
+Daginstitution 3-5 år,Vordingborg,2021,164,164
+Daginstitution 3-5 år,Vordingborg,2022,152,152
+Daginstitution 3-5 år,Vordingborg,2023,122,122
+Daginstitution 3-5 år,Vordingborg,2024,123,123
+Daginstitution 3-5 år,Vordingborg,2025,120,120
+Daginstitution 3-5 år,Assens,2021,399,399
+Daginstitution 3-5 år,Assens,2022,402,402
+Daginstitution 3-5 år,Assens,2023,393,393
+Daginstitution 3-5 år,Assens,2024,368,368
+Daginstitution 3-5 år,Assens,2025,359,359
+Daginstitution 3-5 år,Faaborg-Midtfyn,2021,413,413
+Daginstitution 3-5 år,Faaborg-Midtfyn,2022,436,436
+Daginstitution 3-5 år,Faaborg-Midtfyn,2023,428,428
+Daginstitution 3-5 år,Faaborg-Midtfyn,2024,417,417
+Daginstitution 3-5 år,Faaborg-Midtfyn,2025,425,425
+Daginstitution 3-5 år,Kerteminde,2021,94,94
+Daginstitution 3-5 år,Kerteminde,2022,93,93
+Daginstitution 3-5 år,Kerteminde,2023,79,79
+Daginstitution 3-5 år,Kerteminde,2024,81,81
+Daginstitution 3-5 år,Kerteminde,2025,83,83
+Daginstitution 3-5 år,Langeland,2021,37,37
+Daginstitution 3-5 år,Langeland,2022,39,39
+Daginstitution 3-5 år,Langeland,2023,34,34
+Daginstitution 3-5 år,Langeland,2024,38,38
+Daginstitution 3-5 år,Langeland,2025,40,40
+Daginstitution 3-5 år,Middelfart,2021,187,187
+Daginstitution 3-5 år,Middelfart,2022,185,185
+Daginstitution 3-5 år,Middelfart,2023,183,183
+Daginstitution 3-5 år,Middelfart,2024,182,182
+Daginstitution 3-5 år,Middelfart,2025,189,189
+Daginstitution 3-5 år,Nordfyns,2021,91,91
+Daginstitution 3-5 år,Nordfyns,2022,95,95
+Daginstitution 3-5 år,Nordfyns,2023,89,89
+Daginstitution 3-5 år,Nordfyns,2024,83,83
+Daginstitution 3-5 år,Nordfyns,2025,87,87
+Daginstitution 3-5 år,Nyborg,2021,125,125
+Daginstitution 3-5 år,Nyborg,2022,120,120
+Daginstitution 3-5 år,Nyborg,2023,109,109
+Daginstitution 3-5 år,Nyborg,2024,97,97
+Daginstitution 3-5 år,Nyborg,2025,103,103
+Daginstitution 3-5 år,Odense,2021,796,796
+Daginstitution 3-5 år,Odense,2022,830,830
+Daginstitution 3-5 år,Odense,2023,897,897
+Daginstitution 3-5 år,Odense,2024,937,937
+Daginstitution 3-5 år,Odense,2025,1007,1007
+Daginstitution 3-5 år,Svendborg,2021,284,284
+Daginstitution 3-5 år,Svendborg,2022,280,280
+Daginstitution 3-5 år,Svendborg,2023,282,282
+Daginstitution 3-5 år,Svendborg,2024,276,276
+Daginstitution 3-5 år,Svendborg,2025,268,268
+Daginstitution 3-5 år,Ærø,2021,32,32
+Daginstitution 3-5 år,Ærø,2022,27,27
+Daginstitution 3-5 år,Ærø,2023,22,22
+Daginstitution 3-5 år,Ærø,2024,16,16
+Daginstitution 3-5 år,Ærø,2025,21,21
+Daginstitution 3-5 år,Billund,2021,163,163
+Daginstitution 3-5 år,Billund,2022,168,168
+Daginstitution 3-5 år,Billund,2023,166,166
+Daginstitution 3-5 år,Billund,2024,174,174
+Daginstitution 3-5 år,Billund,2025,161,161
+Daginstitution 3-5 år,Esbjerg,2021,306,306
+Daginstitution 3-5 år,Esbjerg,2022,291,291
+Daginstitution 3-5 år,Esbjerg,2023,285,285
+Daginstitution 3-5 år,Esbjerg,2024,282,282
+Daginstitution 3-5 år,Esbjerg,2025,274,274
+Daginstitution 3-5 år,Fanø,2021,0,0
+Daginstitution 3-5 år,Fanø,2022,0,0
+Daginstitution 3-5 år,Fanø,2023,0,0
+Daginstitution 3-5 år,Fanø,2024,0,0
+Daginstitution 3-5 år,Fanø,2025,0,0
+Daginstitution 3-5 år,Fredericia,2021,327,327
+Daginstitution 3-5 år,Fredericia,2022,318,318
+Daginstitution 3-5 år,Fredericia,2023,327,327
+Daginstitution 3-5 år,Fredericia,2024,321,321
+Daginstitution 3-5 år,Fredericia,2025,341,341
+Daginstitution 3-5 år,Haderslev,2021,170,170
+Daginstitution 3-5 år,Haderslev,2022,175,175
+Daginstitution 3-5 år,Haderslev,2023,99,99
+Daginstitution 3-5 år,Haderslev,2024,92,92
+Daginstitution 3-5 år,Haderslev,2025,84,84
+Daginstitution 3-5 år,Kolding,2021,283,283
+Daginstitution 3-5 år,Kolding,2022,297,297
+Daginstitution 3-5 år,Kolding,2023,302,302
+Daginstitution 3-5 år,Kolding,2024,315,315
+Daginstitution 3-5 år,Kolding,2025,325,325
+Daginstitution 3-5 år,Sønderborg,2021,167,167
+Daginstitution 3-5 år,Sønderborg,2022,170,170
+Daginstitution 3-5 år,Sønderborg,2023,172,172
+Daginstitution 3-5 år,Sønderborg,2024,181,181
+Daginstitution 3-5 år,Sønderborg,2025,168,168
+Daginstitution 3-5 år,Tønder,2021,50,50
+Daginstitution 3-5 år,Tønder,2022,45,45
+Daginstitution 3-5 år,Tønder,2023,56,56
+Daginstitution 3-5 år,Tønder,2024,59,59
+Daginstitution 3-5 år,Tønder,2025,57,57
+Daginstitution 3-5 år,Varde,2021,198,198
+Daginstitution 3-5 år,Varde,2022,201,201
+Daginstitution 3-5 år,Varde,2023,222,222
+Daginstitution 3-5 år,Varde,2024,113,113
+Daginstitution 3-5 år,Varde,2025,189,189
+Daginstitution 3-5 år,Vejen,2021,195,195
+Daginstitution 3-5 år,Vejen,2022,205,205
+Daginstitution 3-5 år,Vejen,2023,225,225
+Daginstitution 3-5 år,Vejen,2024,242,242
+Daginstitution 3-5 år,Vejen,2025,243,243
+Daginstitution 3-5 år,Vejle,2021,358,358
+Daginstitution 3-5 år,Vejle,2022,397,397
+Daginstitution 3-5 år,Vejle,2023,417,417
+Daginstitution 3-5 år,Vejle,2024,412,412
+Daginstitution 3-5 år,Vejle,2025,406,406
+Daginstitution 3-5 år,Aabenraa,2021,481,481
+Daginstitution 3-5 år,Aabenraa,2022,557,557
+Daginstitution 3-5 år,Aabenraa,2023,550,550
+Daginstitution 3-5 år,Aabenraa,2024,518,518
+Daginstitution 3-5 år,Aabenraa,2025,469,469
+Daginstitution 3-5 år,Favrskov,2021,54,54
+Daginstitution 3-5 år,Favrskov,2022,58,58
+Daginstitution 3-5 år,Favrskov,2023,56,56
+Daginstitution 3-5 år,Favrskov,2024,60,60
+Daginstitution 3-5 år,Favrskov,2025,57,57
+Daginstitution 3-5 år,Hedensted,2021,137,137
+Daginstitution 3-5 år,Hedensted,2022,151,151
+Daginstitution 3-5 år,Hedensted,2023,140,140
+Daginstitution 3-5 år,Hedensted,2024,122,122
+Daginstitution 3-5 år,Hedensted,2025,51,51
+Daginstitution 3-5 år,Horsens,2021,405,405
+Daginstitution 3-5 år,Horsens,2022,435,435
+Daginstitution 3-5 år,Horsens,2023,407,407
+Daginstitution 3-5 år,Horsens,2024,444,444
+Daginstitution 3-5 år,Horsens,2025,450,450
+Daginstitution 3-5 år,Norddjurs,2021,87,87
+Daginstitution 3-5 år,Norddjurs,2022,97,97
+Daginstitution 3-5 år,Norddjurs,2023,103,103
+Daginstitution 3-5 år,Norddjurs,2024,101,101
+Daginstitution 3-5 år,Norddjurs,2025,107,107
+Daginstitution 3-5 år,Odder,2021,81,81
+Daginstitution 3-5 år,Odder,2022,89,89
+Daginstitution 3-5 år,Odder,2023,82,82
+Daginstitution 3-5 år,Odder,2024,43,43
+Daginstitution 3-5 år,Odder,2025,41,41
+Daginstitution 3-5 år,Randers,2021,218,218
+Daginstitution 3-5 år,Randers,2022,234,234
+Daginstitution 3-5 år,Randers,2023,230,230
+Daginstitution 3-5 år,Randers,2024,229,229
+Daginstitution 3-5 år,Randers,2025,228,228
+Daginstitution 3-5 år,Samsø,2021,40,40
+Daginstitution 3-5 år,Samsø,2022,44,44
+Daginstitution 3-5 år,Samsø,2023,43,43
+Daginstitution 3-5 år,Samsø,2024,35,35
+Daginstitution 3-5 år,Samsø,2025,0,0
+Daginstitution 3-5 år,Silkeborg,2021,311,311
+Daginstitution 3-5 år,Silkeborg,2022,352,352
+Daginstitution 3-5 år,Silkeborg,2023,396,396
+Daginstitution 3-5 år,Silkeborg,2024,425,425
+Daginstitution 3-5 år,Silkeborg,2025,424,424
+Daginstitution 3-5 år,Skanderborg,2021,233,233
+Daginstitution 3-5 år,Skanderborg,2022,245,245
+Daginstitution 3-5 år,Skanderborg,2023,304,304
+Daginstitution 3-5 år,Skanderborg,2024,292,292
+Daginstitution 3-5 år,Skanderborg,2025,329,329
+Daginstitution 3-5 år,Syddjurs,2021,205,205
+Daginstitution 3-5 år,Syddjurs,2022,224,224
+Daginstitution 3-5 år,Syddjurs,2023,228,228
+Daginstitution 3-5 år,Syddjurs,2024,237,237
+Daginstitution 3-5 år,Syddjurs,2025,239,239
+Daginstitution 3-5 år,Aarhus,2021,391,391
+Daginstitution 3-5 år,Aarhus,2022,387,387
+Daginstitution 3-5 år,Aarhus,2023,389,389
+Daginstitution 3-5 år,Aarhus,2024,395,395
+Daginstitution 3-5 år,Aarhus,2025,0,0
+Daginstitution 3-5 år,Herning,2021,309,309
+Daginstitution 3-5 år,Herning,2022,310,310
+Daginstitution 3-5 år,Herning,2023,311,311
+Daginstitution 3-5 år,Herning,2024,316,316
+Daginstitution 3-5 år,Herning,2025,320,320
+Daginstitution 3-5 år,Holstebro,2021,222,222
+Daginstitution 3-5 år,Holstebro,2022,261,261
+Daginstitution 3-5 år,Holstebro,2023,187,187
+Daginstitution 3-5 år,Holstebro,2024,185,185
+Daginstitution 3-5 år,Holstebro,2025,189,189
+Daginstitution 3-5 år,Ikast-Brande,2021,167,167
+Daginstitution 3-5 år,Ikast-Brande,2022,175,175
+Daginstitution 3-5 år,Ikast-Brande,2023,170,170
+Daginstitution 3-5 år,Ikast-Brande,2024,168,168
+Daginstitution 3-5 år,Ikast-Brande,2025,178,178
+Daginstitution 3-5 år,Lemvig,2021,102,102
+Daginstitution 3-5 år,Lemvig,2022,100,100
+Daginstitution 3-5 år,Lemvig,2023,109,109
+Daginstitution 3-5 år,Lemvig,2024,94,94
+Daginstitution 3-5 år,Lemvig,2025,84,84
+Daginstitution 3-5 år,Ringkøbing-Skjern,2021,357,357
+Daginstitution 3-5 år,Ringkøbing-Skjern,2022,503,503
+Daginstitution 3-5 år,Ringkøbing-Skjern,2023,517,517
+Daginstitution 3-5 år,Ringkøbing-Skjern,2024,509,509
+Daginstitution 3-5 år,Ringkøbing-Skjern,2025,454,454
+Daginstitution 3-5 år,Skive,2021,69,69
+Daginstitution 3-5 år,Skive,2022,79,79
+Daginstitution 3-5 år,Skive,2023,86,86
+Daginstitution 3-5 år,Skive,2024,86,86
+Daginstitution 3-5 år,Skive,2025,72,72
+Daginstitution 3-5 år,Struer,2021,21,21
+Daginstitution 3-5 år,Struer,2022,44,44
+Daginstitution 3-5 år,Struer,2023,47,47
+Daginstitution 3-5 år,Struer,2024,51,51
+Daginstitution 3-5 år,Struer,2025,51,51
+Daginstitution 3-5 år,Viborg,2021,457,457
+Daginstitution 3-5 år,Viborg,2022,431,431
+Daginstitution 3-5 år,Viborg,2023,425,425
+Daginstitution 3-5 år,Viborg,2024,427,427
+Daginstitution 3-5 år,Viborg,2025,434,434
+Daginstitution 3-5 år,Brønderslev,2021,187,187
+Daginstitution 3-5 år,Brønderslev,2022,163,163
+Daginstitution 3-5 år,Brønderslev,2023,110,110
+Daginstitution 3-5 år,Brønderslev,2024,102,102
+Daginstitution 3-5 år,Brønderslev,2025,102,102
+Daginstitution 3-5 år,Frederikshavn,2021,83,83
+Daginstitution 3-5 år,Frederikshavn,2022,83,83
+Daginstitution 3-5 år,Frederikshavn,2023,71,71
+Daginstitution 3-5 år,Frederikshavn,2024,69,69
+Daginstitution 3-5 år,Frederikshavn,2025,76,76
+Daginstitution 3-5 år,Hjørring,2021,339,339
+Daginstitution 3-5 år,Hjørring,2022,345,345
+Daginstitution 3-5 år,Hjørring,2023,349,349
+Daginstitution 3-5 år,Hjørring,2024,274,274
+Daginstitution 3-5 år,Hjørring,2025,239,239
+Daginstitution 3-5 år,Jammerbugt,2021,239,239
+Daginstitution 3-5 år,Jammerbugt,2022,249,249
+Daginstitution 3-5 år,Jammerbugt,2023,227,227
+Daginstitution 3-5 år,Jammerbugt,2024,201,201
+Daginstitution 3-5 år,Jammerbugt,2025,186,186
+Daginstitution 3-5 år,Læsø,2021,0,0
+Daginstitution 3-5 år,Læsø,2022,0,0
+Daginstitution 3-5 år,Læsø,2023,0,0
+Daginstitution 3-5 år,Læsø,2024,0,0
+Daginstitution 3-5 år,Læsø,2025,0,0
+Daginstitution 3-5 år,Mariagerfjord,2021,146,146
+Daginstitution 3-5 år,Mariagerfjord,2022,168,168
+Daginstitution 3-5 år,Mariagerfjord,2023,198,198
+Daginstitution 3-5 år,Mariagerfjord,2024,211,211
+Daginstitution 3-5 år,Mariagerfjord,2025,201,201
+Daginstitution 3-5 år,Morsø,2021,202,202
+Daginstitution 3-5 år,Morsø,2022,218,218
+Daginstitution 3-5 år,Morsø,2023,227,227
+Daginstitution 3-5 år,Morsø,2024,185,185
+Daginstitution 3-5 år,Morsø,2025,176,176
+Daginstitution 3-5 år,Rebild,2021,85,85
+Daginstitution 3-5 år,Rebild,2022,81,81
+Daginstitution 3-5 år,Rebild,2023,90,90
+Daginstitution 3-5 år,Rebild,2024,106,106
+Daginstitution 3-5 år,Rebild,2025,115,115
+Daginstitution 3-5 år,Thisted,2021,499,499
+Daginstitution 3-5 år,Thisted,2022,491,491
+Daginstitution 3-5 år,Thisted,2023,473,473
+Daginstitution 3-5 år,Thisted,2024,437,437
+Daginstitution 3-5 år,Thisted,2025,434,434
+Daginstitution 3-5 år,Vesthimmerlands,2021,147,147
+Daginstitution 3-5 år,Vesthimmerlands,2022,163,163
+Daginstitution 3-5 år,Vesthimmerlands,2023,166,166
+Daginstitution 3-5 år,Vesthimmerlands,2024,167,167
+Daginstitution 3-5 år,Vesthimmerlands,2025,152,152
+Daginstitution 3-5 år,Aalborg,2021,336,336
+Daginstitution 3-5 år,Aalborg,2022,327,327
+Daginstitution 3-5 år,Aalborg,2023,311,311
+Daginstitution 3-5 år,Aalborg,2024,281,281
+Daginstitution 3-5 år,Aalborg,2025,307,307
